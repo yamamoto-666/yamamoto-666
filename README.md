@@ -1,6 +1,6 @@
 #はじめまして🖐️
 
-<img align="right" src="https://raw.githubusercontent.com/yamamoto-666/yamamoto-666/main/cat.gif" width="150" alt="Coding Cat">
+<img align="right" src="https://raw.githubusercontent.com/yamamoto-666/yamamoto-666/main/cat.gif" width="120" alt="Coding Cat">
 
 PHP・Laravelを中心にWebアプリケーションの開発に取り組んでいます。
 
