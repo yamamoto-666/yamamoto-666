@@ -9,9 +9,6 @@ API設計・データベース設計・自動テストなどを学習してい�
 
 データの整合性や保守性、拡張性を意識した
 システム開発を心がけています。
-<br>
-<br>
-<br clear="right">
 
 ## 🛠️ 技術スタック
 
@@ -20,6 +17,7 @@ API設計・データベース設計・自動テストなどを学習してい�
 ![Backend](https://skillicons.dev/icons?i=php,laravel,mysql,postgres,sqlite)
 
 ### フロントエンド
+<br clear="right">
 
 ![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap)
 
