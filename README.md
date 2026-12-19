@@ -17,7 +17,6 @@ API設計・データベース設計・自動テストなどを学習してい�
 ![Backend](https://skillicons.dev/icons?i=php,laravel,mysql,postgres,sqlite)
 
 ### フロントエンド
-<br clear="right">
 
 ![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap)
 
@@ -58,6 +57,7 @@ LaravelとNext.jsを使用した英語学習Webアプリケーションを個人
 
 ## 📊 GitHub 活動統計
 
+<br clear="right">
 <div align="center">
 
 <img height="150" src="https://github-readme-stats.vercel.app/api?username=yamamoto-666&show_icons=true&theme=tokyonight&hide_border=true&locale=ja" alt="GitHub活動統計">
