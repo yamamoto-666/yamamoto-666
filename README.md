@@ -1,8 +1,9 @@
-#はじめまして🖐️
+#  はじめまして🖐️
 
-<img align="right" src="./cat-lower.gif" width="120" alt="Coding Cat">
-
+バックエンドエンジニアを目指し、
 PHP・Laravelを中心にWebアプリケーションの開発に取り組んでいます。
+
+<img align="right" src="https://raw.githubusercontent.com/yamamoto-666/yamamoto-666/main/cat.gif" width="120" alt="Coding Cat">
 
 現在は、英語学習アプリ「Elephant」の個人開発を通じて、
 API設計・データベース設計・自動テストなどを学習しています。
@@ -11,6 +12,7 @@ API設計・データベース設計・自動テストなどを学習してい�
 システム開発を心がけています。
 
 <br clear="right">
+
 ## 🛠️ 技術スタック
 
 ### バックエンド・データベース
