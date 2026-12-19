@@ -1,6 +1,6 @@
 #はじめまして🖐️
 
-<img align="right" src="https://raw.githubusercontent.com/yamamoto-666/yamamoto-666/main/cat.gif" width="120" alt="Coding Cat">
+<img align="right" src="./cat-lower.gif" width="120" alt="Coding Cat">
 
 PHP・Laravelを中心にWebアプリケーションの開発に取り組んでいます。
 
@@ -10,6 +10,7 @@ API設計・データベース設計・自動テストなどを学習してい�
 データの整合性や保守性、拡張性を意識した
 システム開発を心がけています。
 
+<br clear="right">
 ## 🛠️ 技術スタック
 
 ### バックエンド・データベース
@@ -57,7 +58,6 @@ LaravelとNext.jsを使用した英語学習Webアプリケーションを個人
 
 ## 📊 GitHub 活動統計
 
-<br clear="right">
 <div align="center">
 
 <img height="150" src="https://github-readme-stats.vercel.app/api?username=yamamoto-666&show_icons=true&theme=tokyonight&hide_border=true&locale=ja" alt="GitHub活動統計">
