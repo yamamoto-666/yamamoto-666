@@ -2,7 +2,6 @@
 
 <img align="right" src="https://raw.githubusercontent.com/yamamoto-666/yamamoto-666/main/cat.gif" width="180" alt="Coding Cat">
 
-バックエンドエンジニアを目指し、
 PHP・Laravelを中心にWebアプリケーションの開発に取り組んでいます。
 
 現在は、英語学習アプリ「Elephant」の個人開発を通じて、
