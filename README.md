@@ -1,6 +1,5 @@
 #  はじめまして🖐️
 
-バックエンドエンジニアを目指し、
 PHP・Laravelを中心にWebアプリケーションの開発に取り組んでいます。
 
 <img align="right" src="https://raw.githubusercontent.com/yamamoto-666/yamamoto-666/main/cat.gif" width="120" alt="Coding Cat">
